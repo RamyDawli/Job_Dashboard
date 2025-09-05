@@ -12,7 +12,7 @@ This project was created as a _hobby project_ using a real-world dataset of 2024
     * **Busttons & Bookmarks:** Creating seamless navigation and interactive storytelling.
 
     # Dashboard Overview 
-    ![Dashboard Page](/IMG-20140327-WA0005.jpg)
+    ![Dashboard Page](/Skärmbild%202025-09-05%20112816.png)
 
 
     # Conclusion 
